@@ -1,0 +1,6 @@
+# Tested computational and repository-checking dependencies (Python 3.12).
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+Pillow==12.3.0
+PyYAML==6.0.3

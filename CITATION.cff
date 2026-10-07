@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this computational companion when using its code or figures. Publication metadata will be added when confirmed."
+type: software
+title: "A Class of Fourth-Order Iterative Functional BVPs with State-Dependent Arguments: Computational Companion"
+authors:
+  - family-names: Khuddush
+    given-names: Mahammad
+    orcid: "https://orcid.org/0000-0002-1236-8334"
+    affiliation: "Vignan's Institute of Information Technology (Autonomous); Woxsen University"
+version: 1.0.0
+license: MIT
+keywords:
+  - fourth-order boundary value problems
+  - state-dependent arguments
+  - Green functions
+  - Nystrom discretization
+  - fixed-point iteration
+# TODO: repository-code: add the real https://github.com/OWNER/REPOSITORY URL after upload.
+# TODO: doi: add a real software DOI only after a DOI has been assigned.
+# TODO: preferred-citation: add confirmed manuscript publication metadata when available.
+# Unknown identifiers are comments, not invalid DOI strings or invented metadata.

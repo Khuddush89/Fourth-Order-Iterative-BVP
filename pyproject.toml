@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fourth-order-iterative-bvp"
+version = "1.0.0"
+description = "Reproducible fourth-order BVP computations with state-dependent arguments"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{name = "Mahammad Khuddush", email = "khuddush89@gmail.com"}]
+dependencies = ["numpy==2.3.5", "scipy==1.17.0", "matplotlib==3.10.8", "Pillow==12.3.0", "PyYAML==6.0.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
