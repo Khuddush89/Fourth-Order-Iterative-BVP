@@ -60,6 +60,8 @@ The folder [`R2_revision/`](R2_revision/README.md) contains the scripts used for
 
 To run them, `cd R2_revision/scripts` and execute `python green_constants.py`, `python run_all.py`, `python run_tables2.py`, `python extra_checks.py`, `python make_figures.py` and `python make_tables.py`. They need mpmath and sympy in addition to `requirements.txt`. See [`R2_revision/README.md`](R2_revision/README.md) for details.
 
+> **Note:** running the root `run_all.py` regenerates the pre-R2 tables and figures; the R2 versions are in [`R2_revision/`](R2_revision/README.md) (tables in `results/table_R2_*.tex`).
+
 <a id="motivation"></a>
 ## 🔬 Motivation
 
@@ -155,8 +157,8 @@ For the supplied example, the sufficient existence range is approximately $0<\la
 | Experiment | What it measures | Output |
 | :--- | :--- | :--- |
 | 🧮 Kernel study | Constants, kernel sections, first derivative | [Figures 1–3](docs/figures.md) |
-| 📘 Base example | Displacement and slope at $\lambda=0.01$ | [Figure 4](figures/static/fig_example.png) |
-| 📉 Iteration and mesh | Successive increments, mesh doubling, collocation discrepancy | [Figure 5](figures/static/fig_convergence.png) |
+| 📘 Base example | Displacement and slope at $\lambda=0.01$ | [Figure 4](R2_revision/figures/fig_example.png) |
+| 📉 Iteration and mesh | Successive increments, mesh doubling, collocation discrepancy | [Figure 5](R2_revision/figures/fig_convergence.png) |
 | 📈 Load dependence | Equilibrium changes as $\lambda$ varies | [Figure 6](figures/static/fig_lambda.png) |
 | 🔬 Parameter and feedback studies | Changes in $(\ell_1,\ell_2)$ and removal of the iterative term | [Figures 7–8](docs/figures.md) |
 | ⚖️ Boundary defect | Third derivative at the right endpoint | [JSON results](results/results.json) |

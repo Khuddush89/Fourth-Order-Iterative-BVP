@@ -1,14 +1,14 @@
 # Figure guide
 
-All static scientific figures are supplied as 400-dpi PNG, PDF and SVG in `figures/static/`. Vector text and lines are retained in PDF/SVG where possible; original 3D surfaces are rasterized at 400 dpi. Use PNG for GitHub display and PDF/SVG for export.
+All static scientific figures are supplied as 400-dpi PNG, PDF and SVG in `figures/static/`, except the three pre-R2 figures `fig_green_sections`, `fig_example` and `fig_convergence`, which were removed; their R2 versions are 200-dpi PNG files in `R2_revision/figures/`. Vector text and lines are retained in PDF/SVG where possible; original 3D surfaces are rasterized at 400 dpi. Use PNG for GitHub display and PDF/SVG for export.
 
 | File stem | Caption / interpretation | Generator |
 | --- | --- | --- |
 | `fig_green_3d` | Green kernel surface and contours, parameters (1,2), including the diagonal. | `bvp4.figures` |
-| `fig_green_sections` | Kernel sections, diagonal and integrated kernel W. | `bvp4.figures` |
+| `fig_green_sections` | Kernel sections, diagonal and integrated kernel W. R2 version (PNG, with the diagonal integral $D_G$): [`R2_revision/figures/fig_green_sections.png`](../R2_revision/figures/fig_green_sections.png). | `R2_revision/scripts/make_figures.py` |
 | `fig_dGdz` | First kernel derivative, sampled optimal value and explicit upper bound. | `bvp4.figures` |
-| `fig_example` | Base displacement and slope, lambda=0.01, compared with invariant-set bounds. | `bvp4.figures` |
-| `fig_convergence` | Discrete increments and relative mesh / collocation discrepancies. | `bvp4.figures` |
+| `fig_example` | Base displacement and slope, lambda=0.01, compared with invariant-set bounds. R2 version (PNG, both parameter pairs): [`R2_revision/figures/fig_example.png`](../R2_revision/figures/fig_example.png). | `R2_revision/scripts/make_figures.py` |
+| `fig_convergence` | Discrete increments and relative mesh / collocation discrepancies. R2 version (PNG, with the a posteriori bound): [`R2_revision/figures/fig_convergence.png`](../R2_revision/figures/fig_convergence.png). | `R2_revision/scripts/make_figures.py` |
 | `fig_lambda` | Equilibrium profiles and load-dependent surface for loads below the sufficient uniqueness threshold. | `bvp4.figures` |
 | `fig_ell_iter` | Operator parameter study and comparison with feedback removed. | `bvp4.figures` |
 | `fig_feedback` | Difference from feedback-free model and relative contribution; higher-load curves have no uniqueness claim. | `bvp4.figures` |
