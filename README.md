@@ -47,6 +47,19 @@ Computational companion to the research manuscript by **Mahammad Khuddush**. Thi
 
 </details>
 
+<a id="r2"></a>
+## 🔁 R2 revision scripts
+
+The folder [`R2_revision/`](R2_revision/README.md) contains the scripts used for the R2 revision (JAMC-D-26-03163R2). They are separate from the original companion code, which is unchanged.
+
+- **Corrected bound:** the admissible constant is $A_G=W(1)=\max_{z}\int_0^1G(z,s)\,ds$, given in closed form. For $(\ell_1,\ell_2)=(1,2)$, $A_G=0.0561321$, while the diagonal integral $\int_0^1G(s,s)\,ds=0.0465967$ is not an upper bound (`green_constants.py`).
+- **Mesh study:** $N=25,\dots,1600$, with mesh-doubling differences and experimental orders (`run_all.py`).
+- **SciPy collocation check:** an independent solution from `scipy.integrate.solve_bvp`, compared with the Nyström approximation.
+- **A posteriori error bound** $\beta_N=\|Tu_N-u_N\|_\infty/(1-q_*)$.
+- **Exact-solution test:** a manufactured problem with $u_{\rm ex}(z)=\tfrac12\sin(\pi z/2)$, for $(\ell_1,\ell_2)=(1,2)$ and $(0.5,1)$.
+
+To run them, `cd R2_revision/scripts` and execute `python green_constants.py`, `python run_all.py`, `python run_tables2.py`, `python extra_checks.py`, `python make_figures.py` and `python make_tables.py`. They need mpmath and sympy in addition to `requirements.txt`. See [`R2_revision/README.md`](R2_revision/README.md) for details.
+
 <a id="motivation"></a>
 ## 🔬 Motivation
 
